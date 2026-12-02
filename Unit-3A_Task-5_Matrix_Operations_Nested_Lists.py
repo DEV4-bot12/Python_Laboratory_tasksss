@@ -1,0 +1,20 @@
+A = [[1, 2], [3, 4]]
+B = [[5, 6], [7, 8]]
+
+print("Addition:")
+for i in range(2):
+    for j in range(2):
+        print(A[i][j] + B[i][j], end=" ")
+    print()
+
+print("Subtraction:")
+for i in range(2):
+    for j in range(2):
+        print(A[i][j] - B[i][j], end=" ")
+    print()
+
+print("Multiplication:")
+for i in range(2):
+    for j in range(2):
+        print(A[i][0]*B[0][j] + A[i][1]*B[1][j], end=" ")
+    print()
